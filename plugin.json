@@ -1,0 +1,1 @@
+{"$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json","name":"playzip","version":"1.0.0","description":"Build, playtest and publish multiplayer browser games with Play.zip."}

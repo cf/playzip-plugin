@@ -1,0 +1,10 @@
+{
+  "name": "playzip",
+  "version": "1.0.0",
+  "description": "Build, playtest and publish multiplayer browser games with Play.zip.",
+  "author": {
+    "name": "Play.zip",
+    "url": "https://play.zip"
+  },
+  "homepage": "https://play.zip/skill"
+}
