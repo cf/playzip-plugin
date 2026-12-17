@@ -1,4 +1,0 @@
-interface:
-  display_name: "Play.zip"
-  short_description: "Build, playtest and host multiplayer browser games"
-  default_prompt: "Use $playzip to build and playtest a two-player co-op browser game, publish it publicly, and give me the play link."

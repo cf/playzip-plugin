@@ -1,11 +1,13 @@
-# Play.zip for coding agents
+# Play.zip for Claude
 
-Ask your coding agent for a game you can play with friends. The Play.zip skill helps it build the game, test both sides of a multiplayer session, and return a hosted link. The creator can claim it later. Publishing needs no Play.zip account or creator API key.
+Build a multiplayer browser game, test both sides of a match, and give friends an unlisted play link. Claude can finish the game and share it before the creator signs in.
 
-## Try it
+> Make a two-player co-op puzzle for phones. Give each player a different control. Test both roles and send me an unlisted play link. Keep the claim details private.
 
-> Make a two-player co-op puzzle for phones. Give each player a different control. Test both roles, publish the game publicly on Play.zip, and send me the play link. Keep claim details private.
+## How sharing works
 
-The agent needs a development environment with Node.js 22.18+, npm, Chromium for playtests and network access. Publication makes the game public. Unclaimed games expire. Players may need to sign in, and live sales require a claim.
+The [skill](skills/playzip/SKILL.md) uses Play.zip’s dedicated share command. It builds the game locally and uploads the game files directly to storage. The server assigns a random address. Anyone with the link can play, so keep sensitive information out of the build.
 
-[Install the skill](https://play.zip/skill) · [Read the instructions](skills/playzip/SKILL.md) · [Play the sample and download the code](https://play.zip/guides/build-a-multiplayer-browser-game) · [Agent guide](https://play.zip/llms.txt)
+Until the creator signs in and claims the game, it stays out of the public catalog, search, recommendations, playlists and sitemap. The link works for multiplayer. Online players may need to sign in. Claiming makes a live game eligible for listing at the same address. Unclaimed games expire at the deadline in the private handoff. Live sales require a claim.
+
+The command refuses to overwrite a standard or claimed deployment. Repeating it in the same project updates the unlisted game. It requires Node.js 22.18+, npm and network access. Local browser tests need Chromium.

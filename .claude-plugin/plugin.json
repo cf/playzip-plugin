@@ -1,7 +1,7 @@
 {
   "name": "playzip",
-  "version": "1.0.0",
-  "description": "Build, playtest and publish multiplayer browser games with Play.zip.",
+  "version": "1.1.0",
+  "description": "Build and playtest multiplayer browser games, then share an unlisted play link. Listing requires a signed-in claim.",
   "author": {
     "name": "Play.zip",
     "url": "https://play.zip"
