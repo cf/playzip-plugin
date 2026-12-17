@@ -1,6 +1,6 @@
 {
   "name": "playzip",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "displayName": "Play.zip: Multiplayer Game SDK",
   "description": "Build and host without sign-in. Playtest multiplayer browser games and share unlisted links. Public listing requires a signed-in claim.",
   "author": {
